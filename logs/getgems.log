@@ -1,0 +1,169 @@
+2026-05-10 13:03:40 - werkzeug - INFO - [_internal.py:187] - [_log] - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.1:5000
+2026-05-10 13:03:40 - werkzeug - INFO - [_internal.py:187] - [_log] - [33mPress CTRL+C to quit[0m
+2026-05-10 13:03:41 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Restarting with stat
+2026-05-10 13:03:42 - werkzeug - WARNING - [_internal.py:187] - [_log] -  * Debugger is active!
+2026-05-10 13:03:42 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Debugger PIN: 135-998-069
+2026-05-10 13:04:22 - __main__ - INFO - [app.py:241] - [initialize_app] - Database initialized
+2026-05-10 13:04:22 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:04:22] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:04:23 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:04:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:04:49 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:04:49] "GET /auth HTTP/1.1" 200 -
+2026-05-10 13:18:24 - werkzeug - INFO - [_internal.py:187] - [_log] - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.1:5000
+2026-05-10 13:18:24 - werkzeug - INFO - [_internal.py:187] - [_log] - [33mPress CTRL+C to quit[0m
+2026-05-10 13:18:24 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Restarting with stat
+2026-05-10 13:18:25 - werkzeug - WARNING - [_internal.py:187] - [_log] -  * Debugger is active!
+2026-05-10 13:18:25 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Debugger PIN: 135-998-069
+2026-05-10 13:19:17 - __main__ - INFO - [app.py:241] - [initialize_app] - Database initialized
+2026-05-10 13:19:17 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:19:17] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:20:01 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:01] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:20:02 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:20:07 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:07] "GET /stars HTTP/1.1" 200 -
+2026-05-10 13:20:07 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:07] "GET /api/user/balance?user_id=5687713020 HTTP/1.1" 200 -
+2026-05-10 13:20:09 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:09] "GET /collections HTTP/1.1" 200 -
+2026-05-10 13:20:10 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:20:10 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:20:10 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:20:10 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:20:10 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:10] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NDwhFO%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778408393%26signature%3D8HpW4lX49aZkJV3cH6RQwunQ6MgawzNp8MyuhLjZ522clNUfaSb0gdXMN2qUXwVQF9Wt4lqJu1nG_HvUbvfwDA%26hash%3De48848f3e11383be62d9caf25a84a101d7f89b6f33060deb38cee50c813cae4c HTTP/1.1[0m" 500 -
+2026-05-10 13:20:10 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:10] "GET /profile HTTP/1.1" 200 -
+2026-05-10 13:20:11 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:11] "[33mGET /api/user/by-telegram-id/5687713020 HTTP/1.1[0m" 404 -
+2026-05-10 13:20:11 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:20:11 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:20:11 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:20:11 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:20:11 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:11] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NDwhFO%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778408393%26signature%3D8HpW4lX49aZkJV3cH6RQwunQ6MgawzNp8MyuhLjZ522clNUfaSb0gdXMN2qUXwVQF9Wt4lqJu1nG_HvUbvfwDA%26hash%3De48848f3e11383be62d9caf25a84a101d7f89b6f33060deb38cee50c813cae4c HTTP/1.1[0m" 500 -
+2026-05-10 13:20:18 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:20:18] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:24:42 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:24:42] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:24:43 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:24:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:24:59 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:24:59] "GET /stars HTTP/1.1" 200 -
+2026-05-10 13:24:59 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:24:59] "GET /api/user/balance?user_id=5687713020 HTTP/1.1" 200 -
+2026-05-10 13:25:10 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:10] "GET /collections HTTP/1.1" 200 -
+2026-05-10 13:25:10 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:25:10 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:25:10 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:25:10 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:25:10 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:10] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NnnbTL%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778408681%26signature%3DoTzTeVGjjl-RpD-7N8mFg__Q8_-hp7yNHLVfL0rnPFDQ2t6vgXh3O6iK8-glxiQ0sRkkT3lRSdv00knzwQY9CA%26hash%3D6083846b6a73e22b888e46dcd189cfcfc7380c60c4e4495c2c2ea4d7336c3bdb HTTP/1.1[0m" 500 -
+2026-05-10 13:25:16 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:16] "GET /profile HTTP/1.1" 200 -
+2026-05-10 13:25:16 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:16] "[33mGET /api/user/by-telegram-id/5687713020 HTTP/1.1[0m" 404 -
+2026-05-10 13:25:17 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:25:17 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:25:17 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:25:17 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:25:17 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:17] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NnnbTL%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778408681%26signature%3DoTzTeVGjjl-RpD-7N8mFg__Q8_-hp7yNHLVfL0rnPFDQ2t6vgXh3O6iK8-glxiQ0sRkkT3lRSdv00knzwQY9CA%26hash%3D6083846b6a73e22b888e46dcd189cfcfc7380c60c4e4495c2c2ea4d7336c3bdb HTTP/1.1[0m" 500 -
+2026-05-10 13:25:26 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:26] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:25:31 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:25:31] "GET /api/nft/attributes?name=SwagBag&id=181411&link=https://t.me/nft/SwagBag-181411 HTTP/1.1" 200 -
+2026-05-10 13:39:40 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:40] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:39:40 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:39:42 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:42] "GET /profile HTTP/1.1" 200 -
+2026-05-10 13:39:42 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:42] "[33mGET /api/user/by-telegram-id/5687713020 HTTP/1.1[0m" 404 -
+2026-05-10 13:39:42 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:39:42 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:39:42 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:39:42 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:39:42 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:42] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1OmFQJr%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778409578%26signature%3DokKVnNisF_EcvEv7Nkxi35VvIR3VsXmoIaXTwEldxpLzDnQezGPcPbMChBHk6e8xlsrzMO8c0-OQG_sQo61sCA%26hash%3D2175b686c6dd7759d02508749563426b3274d32c3c0ff5f18b443fe0834c4b23 HTTP/1.1[0m" 500 -
+2026-05-10 13:39:56 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:56] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:39:57 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:39:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:40:02 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:02] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:40:02 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:40:04 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:04] "GET /collections HTTP/1.1" 200 -
+2026-05-10 13:40:04 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:40:04 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:40:04 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:40:04 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:40:04 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:04] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NiaoAx%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778409600%26signature%3De9ootT4AL0VoredvIH4hsqhOerZ3jrxKibw2WCfrs68a6PrI6ADJvuvaAKw899y5s3Cu6Z8c0EjMl0T6LpBsAQ%26hash%3D0fcbaf6ee1d5785555c38901c60394f8682d759f6c2351ccfbbbb5fd6873f6cb HTTP/1.1[0m" 500 -
+2026-05-10 13:40:07 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:07] "GET /profile HTTP/1.1" 200 -
+2026-05-10 13:40:07 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:07] "[33mGET /api/user/by-telegram-id/5687713020 HTTP/1.1[0m" 404 -
+2026-05-10 13:40:08 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:40:08 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:40:08 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:40:08 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:40:08 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:08] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NiaoAx%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778409600%26signature%3De9ootT4AL0VoredvIH4hsqhOerZ3jrxKibw2WCfrs68a6PrI6ADJvuvaAKw899y5s3Cu6Z8c0EjMl0T6LpBsAQ%26hash%3D0fcbaf6ee1d5785555c38901c60394f8682d759f6c2351ccfbbbb5fd6873f6cb HTTP/1.1[0m" 500 -
+2026-05-10 13:40:13 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:13] "GET /stars HTTP/1.1" 200 -
+2026-05-10 13:40:13 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:13] "GET /api/user/balance?user_id=5687713020 HTTP/1.1" 200 -
+2026-05-10 13:40:20 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:20] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:40:22 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:22] "GET /profile HTTP/1.1" 200 -
+2026-05-10 13:40:23 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:23] "[33mGET /api/user/by-telegram-id/5687713020 HTTP/1.1[0m" 404 -
+2026-05-10 13:40:23 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:40:23 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:40:23 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:40:23 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:40:23 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:23] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1NiaoAx%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778409600%26signature%3De9ootT4AL0VoredvIH4hsqhOerZ3jrxKibw2WCfrs68a6PrI6ADJvuvaAKw899y5s3Cu6Z8c0EjMl0T6LpBsAQ%26hash%3D0fcbaf6ee1d5785555c38901c60394f8682d759f6c2351ccfbbbb5fd6873f6cb HTTP/1.1[0m" 500 -
+2026-05-10 13:40:26 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:26] "GET /stars HTTP/1.1" 200 -
+2026-05-10 13:40:26 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:26] "GET /api/user/balance?user_id=5687713020 HTTP/1.1" 200 -
+2026-05-10 13:40:31 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:31] "GET /auth_start HTTP/1.1" 200 -
+2026-05-10 13:40:34 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:34] "GET /auth HTTP/1.1" 200 -
+2026-05-10 13:40:59 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:40:59] "[35m[1mPOST /api/auth/send-code HTTP/1.1[0m" 500 -
+2026-05-10 13:43:36 - werkzeug - INFO - [_internal.py:187] - [_log] - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.1:5000
+2026-05-10 13:43:36 - werkzeug - INFO - [_internal.py:187] - [_log] - [33mPress CTRL+C to quit[0m
+2026-05-10 13:43:36 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Restarting with stat
+2026-05-10 13:43:38 - werkzeug - WARNING - [_internal.py:187] - [_log] -  * Debugger is active!
+2026-05-10 13:43:38 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Debugger PIN: 135-998-069
+2026-05-10 13:43:44 - __main__ - INFO - [app.py:241] - [initialize_app] - Database initialized
+2026-05-10 13:43:44 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:44] "GET /market HTTP/1.1" 200 -
+2026-05-10 13:43:45 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 13:43:46 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:46] "GET /collections HTTP/1.1" 200 -
+2026-05-10 13:43:46 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:43:46 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:43:46 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:43:46 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:43:46 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:46] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1Mw-ntf%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778409823%26signature%3DcPX6zVuF0IBrsJkduvH9fut2uu3KuPnrUnBonp0rAuwKHqrMTSeptTTbREUul1XcoW3ewAicqV8eAy9NRu1YDg%26hash%3D104a76991f25e1d58bc9757e0e349a3e7fc9f081d0a41c1b4a4007ef44f666d6 HTTP/1.1[0m" 500 -
+2026-05-10 13:43:47 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:47] "GET /profile HTTP/1.1" 200 -
+2026-05-10 13:43:48 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:48] "[33mGET /api/user/by-telegram-id/5687713020 HTTP/1.1[0m" 404 -
+2026-05-10 13:43:48 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 13:43:48 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 5687713020
+2026-05-10 13:43:48 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 5687713020: []
+2026-05-10 13:43:48 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 13:43:48 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:48] "[35m[1mGET /api/gifts?init_data=query_id%3DAAH8nANTAgAAAPycA1Mw-ntf%26user%3D%257B%2522id%2522%253A5687713020%252C%2522first_name%2522%253A%2522%25F0%259D%2590%258C%25F0%259D%2590%25AB%25F0%259D%2590%2592%25F0%259D%2590%259A%25F0%259D%2590%25A6%25F0%259D%2590%25AE%25F0%259D%2590%25AB%25F0%259D%2590%259A%25F0%259D%2590%25A2%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522MrSamuraiTG%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252Fsqfybaga8d9_O36531AkMTH2KeONaJd9CncoCNVkMgsMU_gICcoJArzjit9JfpLL.svg%2522%257D%26auth_date%3D1778409823%26signature%3DcPX6zVuF0IBrsJkduvH9fut2uu3KuPnrUnBonp0rAuwKHqrMTSeptTTbREUul1XcoW3ewAicqV8eAy9NRu1YDg%26hash%3D104a76991f25e1d58bc9757e0e349a3e7fc9f081d0a41c1b4a4007ef44f666d6 HTTP/1.1[0m" 500 -
+2026-05-10 13:43:49 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:49] "GET /stars HTTP/1.1" 200 -
+2026-05-10 13:43:49 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:49] "GET /api/user/balance?user_id=5687713020 HTTP/1.1" 200 -
+2026-05-10 13:43:50 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:50] "GET /auth_start HTTP/1.1" 200 -
+2026-05-10 13:43:51 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:51] "GET /auth HTTP/1.1" 200 -
+2026-05-10 13:43:56 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 13:43:56] "[35m[1mPOST /api/auth/send-code HTTP/1.1[0m" 500 -
+2026-05-10 14:55:01 - werkzeug - INFO - [_internal.py:187] - [_log] - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.1:5000
+2026-05-10 14:55:01 - werkzeug - INFO - [_internal.py:187] - [_log] - [33mPress CTRL+C to quit[0m
+2026-05-10 14:55:01 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Restarting with stat
+2026-05-10 14:55:03 - werkzeug - WARNING - [_internal.py:187] - [_log] -  * Debugger is active!
+2026-05-10 14:55:03 - werkzeug - INFO - [_internal.py:187] - [_log] -  * Debugger PIN: 135-998-069
+2026-05-10 14:55:08 - __main__ - INFO - [app.py:241] - [initialize_app] - Database initialized
+2026-05-10 14:55:08 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:08] "GET /market HTTP/1.1" 200 -
+2026-05-10 14:55:08 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 14:55:39 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:39] "GET /market HTTP/1.1" 200 -
+2026-05-10 14:55:40 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-10 14:55:58 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:58] "GET /profile HTTP/1.1" 200 -
+2026-05-10 14:55:58 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:58] "[33mGET /api/user/by-telegram-id/836933823 HTTP/1.1[0m" 404 -
+2026-05-10 14:55:59 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 14:55:59 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 836933823
+2026-05-10 14:55:59 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 836933823: []
+2026-05-10 14:55:59 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 14:55:59 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:55:59] "[35m[1mGET /api/gifts?init_data=query_id%3DAAG_mOIxAAAAAL-Y4jF5JmVc%26user%3D%257B%2522id%2522%253A836933823%252C%2522first_name%2522%253A%2522Carrie%25F0%259F%2590%25B3%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522CarrieTeleg%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252FS6H2z2V-GNcpzoyHtPfDPpDJ6TCK0v4s_3I4EQnaMWQ.svg%2522%257D%26auth_date%3D1778414137%26signature%3DOId9s-5XM9RhlgvIrRddp_UkSvgqAWIYCL7vcWZupHhMyzDfWt_owNh1HLIHWG2l84yT-hBn3alAVs6TtKh7CA%26hash%3D216e7cca72c628bce40edd2e4f51d6ee1fdf0a7d3f188709f67f8fff74d4af9b HTTP/1.1[0m" 500 -
+2026-05-10 14:56:04 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:04] "GET /collections HTTP/1.1" 200 -
+2026-05-10 14:56:04 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 14:56:04 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 836933823
+2026-05-10 14:56:04 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 836933823: []
+2026-05-10 14:56:04 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 14:56:04 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:04] "[35m[1mGET /api/gifts?init_data=query_id%3DAAG_mOIxAAAAAL-Y4jF5JmVc%26user%3D%257B%2522id%2522%253A836933823%252C%2522first_name%2522%253A%2522Carrie%25F0%259F%2590%25B3%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522CarrieTeleg%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252FS6H2z2V-GNcpzoyHtPfDPpDJ6TCK0v4s_3I4EQnaMWQ.svg%2522%257D%26auth_date%3D1778414137%26signature%3DOId9s-5XM9RhlgvIrRddp_UkSvgqAWIYCL7vcWZupHhMyzDfWt_owNh1HLIHWG2l84yT-hBn3alAVs6TtKh7CA%26hash%3D216e7cca72c628bce40edd2e4f51d6ee1fdf0a7d3f188709f67f8fff74d4af9b HTTP/1.1[0m" 500 -
+2026-05-10 14:56:08 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:08] "GET /stars HTTP/1.1" 200 -
+2026-05-10 14:56:08 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:08] "GET /api/user/balance?user_id=836933823 HTTP/1.1" 200 -
+2026-05-10 14:56:09 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:09] "GET /collections HTTP/1.1" 200 -
+2026-05-10 14:56:10 - __main__ - INFO - [app.py:1635] - [get_user_gifts_api] - API request for gifts - init_data present: True
+2026-05-10 14:56:10 - __main__ - INFO - [app.py:1640] - [get_user_gifts_api] - Getting gifts for user: 836933823
+2026-05-10 14:56:10 - __main__ - INFO - [app.py:1642] - [get_user_gifts_api] - Found 0 gifts in database for user 836933823: []
+2026-05-10 14:56:10 - __main__ - ERROR - [app.py:1692] - [get_user_gifts_api] - Error getting user gifts: max_workers must be greater than 0
+2026-05-10 14:56:10 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:10] "[35m[1mGET /api/gifts?init_data=query_id%3DAAG_mOIxAAAAAL-Y4jF5JmVc%26user%3D%257B%2522id%2522%253A836933823%252C%2522first_name%2522%253A%2522Carrie%25F0%259F%2590%25B3%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522CarrieTeleg%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252FS6H2z2V-GNcpzoyHtPfDPpDJ6TCK0v4s_3I4EQnaMWQ.svg%2522%257D%26auth_date%3D1778414137%26signature%3DOId9s-5XM9RhlgvIrRddp_UkSvgqAWIYCL7vcWZupHhMyzDfWt_owNh1HLIHWG2l84yT-hBn3alAVs6TtKh7CA%26hash%3D216e7cca72c628bce40edd2e4f51d6ee1fdf0a7d3f188709f67f8fff74d4af9b HTTP/1.1[0m" 500 -
+2026-05-10 14:56:13 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:13] "GET /market HTTP/1.1" 200 -
+2026-05-10 14:56:17 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:17] "GET /stars HTTP/1.1" 200 -
+2026-05-10 14:56:17 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:17] "GET /api/user/balance?user_id=836933823 HTTP/1.1" 200 -
+2026-05-10 14:56:19 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:19] "GET /auth_start HTTP/1.1" 200 -
+2026-05-10 14:56:21 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:21] "GET /auth HTTP/1.1" 200 -
+2026-05-10 14:56:54 - werkzeug - INFO - [_internal.py:187] - [_log] - 127.0.0.1 - - [10/May/2026 14:56:54] "[35m[1mPOST /api/auth/send-code HTTP/1.1[0m" 500 -
